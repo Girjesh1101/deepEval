@@ -1,0 +1,75 @@
+
+[
+  {
+    "id": 1,
+    "name": "Alpha Components",
+    "industry": "Mobile Components",
+    "country": "China",
+    "company_type": "Manufacturer",
+    "revenue_usd": 1500000000,
+    "employees": 5000
+  },
+  {
+    "id": 2,
+    "name": "Beta Electronics",
+    "industry": "Mobile Components",
+    "country": "China",
+    "company_type": "Manufacturer",
+    "revenue_usd": 800000000,
+    "employees": 2000
+  },
+  {
+    "id": 3,
+    "name": "Gamma Technologies",
+    "industry": "Mobile Components",
+    "country": "India",
+    "company_type": "Manufacturer",
+    "revenue_usd": 2000000000,
+    "employees": 8000
+  },
+  {
+    "id": 4,
+    "name": "Delta Parts",
+    "industry": "Mobile Components",
+    "country": "China",
+    "company_type": "Distributor",
+    "revenue_usd": 2500000000,
+    "employees": 3000
+  },
+  {
+    "id": 5,
+    "name": "Epsilon Circuits",
+    "industry": "Mobile Components",
+    "country": "China",
+    "company_type": "Manufacturer",
+    "revenue_usd": null,
+    "employees": 1500
+  },
+  {
+    "id": 6,
+    "name": "Zeta Semiconductors",
+    "industry": "Semiconductors",
+    "country": "China",
+    "company_type": "Manufacturer",
+    "revenue_usd": 3000000000,
+    "employees": 12000
+  },
+  {
+    "id": 7,
+    "name": "Eta Mobile Solutions",
+    "industry": "Mobile Components",
+    "country": "Taiwan",
+    "company_type": "Manufacturer",
+    "revenue_usd": 1800000000,
+    "employees": 4500
+  },
+  {
+    "id": 8,
+    "name": "Theta Distribution",
+    "industry": "Mobile Components",
+    "country": "China",
+    "company_type": "Distributor",
+    "revenue_usd": 600000000,
+    "employees": 1000
+  }
+]
